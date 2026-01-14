@@ -15,6 +15,7 @@ const worker = new Worker(
   async (job) => {
     const { code, language, input, problemId, problem } = job.data;
 
+    // demo
     console.log("Run worker started for job:", job.id);
     console.log(`Language: ${language}, Problem ID: ${problemId}`);
 
